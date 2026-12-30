@@ -44,3 +44,5 @@ deployment/model/
 .vscode/
 .DS_Store
 Thumbs.db
+
+/dist/

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "npm run build:blob-client",
+    "build": "npm run build:blob-client && node scripts/build-static.mjs",
     "build:blob-client": "esbuild frontend/blob-client.js --bundle --format=iife --global-name=SkripsiCheckBlob --minify --drop:console --legal-comments=eof --banner:js=\"/*! Third-party notices: /static/THIRD_PARTY_NOTICES.txt */\" --outfile=static/blob-client.js",
     "test:node": "node --test tests-node/*.test.js"
   },
